@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Robux Generator - Gratis</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-overlay"></div>
+
+    <div class="main-container">
+        <header>
+            <div class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Roblox_player_icon_black.svg" alt="Roblox Logo" class="roblox-icon">
+                <h1>ROBUX GENERATOR</h1>
+            </div>
+        </header>
+
+        <main id="generator-card" class="card">
+            <div class="card-content" id="step-1">
+                <h2>Mendapatkan Robux Gratis</h2>
+                <p>Masukkan username Roblox Anda dan pilih nominal Robux.</p>
+
+                <div class="input-group">
+                    <label for="username">Username Roblox</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon">👤</span>
+                        <input type="text" id="username" placeholder="Username Anda..." autocomplete="off">
+                    </div>
+                </div>
+
+                <div class="robux-selection">
+                    <label>Pilih Nominal Robux</label>
+                    <div class="robux-grid">
+                        <div class="robux-option" data-amount="100">
+                            <div class="robux-icon-small">R$</div>
+                            <span>100</span>
+                        </div>
+                        <div class="robux-option" data-amount="400">
+                            <div class="robux-icon-small">R$</div>
+                            <span>400</span>
+                        </div>
+                        <div class="robux-option" data-amount="800">
+                            <div class="robux-icon-small">R$</div>
+                            <span>800</span>
+                        </div>
+                        <div class="robux-option" data-amount="1700">
+                            <div class="robux-icon-small">R$</div>
+                            <span>1,700</span>
+                        </div>
+                        <div class="robux-option" data-amount="4500">
+                            <div class="robux-icon-small">R$</div>
+                            <span>4,500</span>
+                        </div>
+                        <div class="robux-option" data-amount="10000">
+                            <div class="robux-icon-small">R$</div>
+                            <span>10,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="generate-btn" class="primary-btn" disabled>GENERATE SEKARANG</button>
+            </div>
+
+            <!-- Simulation Overlay (Hidden by default) -->
+            <div class="simulation-overlay id-hidden" id="simulation-step">
+                <div class="simulation-content">
+                    <div class="status-header">
+                        <div class="loader-spinner"></div>
+                        <h3 id="status-text">Menghubungkan ke Server...</h3>
+                    </div>
+
+                    <div class="console-box">
+                        <div id="console-logs"></div>
+                    </div>
+
+                    <div class="progress-container">
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" id="progress-fill"></div>
+                        </div>
+                        <span id="progress-percent">0%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Verification Step (Hidden by default) -->
+            <div class="verification-step id-hidden" id="verification-step">
+                <div class="verification-content">
+                    <div class="success-icon">✓</div>
+                    <h2>Hampir Selesai!</h2>
+                    <p>Robux sedang menunggu untuk dikirim ke akun <strong id="target-user"></strong>.</p>
+                    <p>Silakan selesaikan verifikasi terakhir untuk membuktikan Anda bukan bot.</p>
+                    <button class="primary-btn" id="verify-btn">VERIFIKASI SEKARANG</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Roblox Fan Site. Bukan situs resmi Roblox Corporation.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
